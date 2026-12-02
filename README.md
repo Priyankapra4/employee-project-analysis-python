@@ -20,3 +20,24 @@ This project explores employee and project-related data using Python and Pandas.
 - Analysed employee roles and seniority levels.
 - Calculated employee bonuses based on project data.
 - Estimated project costs using employee salary information.
+
+## Key Findings
+
+- Combined employee, seniority and project data to create a more complete dataset.
+- Identified employee information relevant to project allocation and seniority.
+- Calculated employee bonuses based on project-related data.
+- Estimated project costs using employee salary information.
+
+## Skills Demonstrated
+
+- Python programming
+- Data cleaning and data manipulation
+- Pandas DataFrames
+- Data merging and transformation
+- Data analysis and calculations
+- Problem-solving and analytical thinking
+
+## Project Files
+
+- Jupyter Notebook (`.ipynb`) – Contains the Python code and analysis.
+- Dataset files – Source data used for the analysis.
