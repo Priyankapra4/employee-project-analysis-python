@@ -11,3 +11,12 @@ This project explores employee and project-related data using Python and Pandas.
 - **Python** – Data analysis and manipulation
 - **Pandas** – Data cleaning, merging and transformation
 - **Jupyter Notebook** – Writing and executing analysis code
+
+## Analysis Performed
+
+- Explored employee, seniority and project datasets.
+- Cleaned and prepared data for analysis.
+- Merged multiple datasets using Pandas.
+- Analysed employee roles and seniority levels.
+- Calculated employee bonuses based on project data.
+- Estimated project costs using employee salary information.
