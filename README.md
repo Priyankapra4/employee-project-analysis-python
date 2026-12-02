@@ -1,2 +1,3 @@
-# employee-project-analysis-python
-Python and Pandas analysis of employee, seniority, and project data, including data cleaning, merges, bonuses, and project costs
+# Employee Project Analysis | Python & Pandas
+
+Analysed employee, seniority and project data using Python and Pandas. Performed data cleaning, data merging and analysis to calculate employee bonuses and project costs, generating useful business insights.
